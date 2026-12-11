@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi
 
 <!--
 **smidge3666/smidge3666** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
