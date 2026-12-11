@@ -1,16 +1,16 @@
-## Hi
+## Hi, I'm smidge
 
-<!--
-**smidge3666/smidge3666** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a high school student from Malaysia building things I wish existed. Mostly tools that make learning faster and frictionless.
 
-Here are some ideas to get you started:
+### Currently Working On
+- **[YapExam](https://github.com/smidge3666/YapExam)** — A voice-first exam app that lets you talk through practice papers and grades your spoken answers against any exam schemes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm Into
+- **Biology, human science & medicine** — Drawn to how the human body works and fascinated by the intersection of science, health, and technology.
+- **Learning sciences & neuroscience** — Interested about how the brain learns, what conditions make information stick, and leveraging those insights into tools.
+- **Building practical tools** — Solving my own study and workflow bottlenecks, and sharing them to others.
+
+### Connect
+Always happy to chat about learning sciences, biology and medicine, or side projects. Feel free to drop an issue or pull request on any of my repos, or reach out directly:
+
+- **Discord:** `layer333`
